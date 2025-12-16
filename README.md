@@ -1,16 +1,50 @@
 <div align="center">
-    <img src="https://avatars3.githubusercontent.com/u/46326568?s=400&amp;u=15e4a4988014780288d30ffb969fd1569fec23e6&amp;v=4" width="128px" style="max-width:100%;">
-    <h1>PreMiD Activities</h1>
+  <img src="https://avatars3.githubusercontent.com/u/46326568?s=400&v=4" width="120" />
+  <h1>Custom PreMiD Activities</h1>
+  <p>Extended Discord Rich Presence for More Websites</p>
 </div>
 
-This repository contains the source code of all Activities that are available in [PreMiD's Store](https://premid.app/store). Activities enhance your Discord presence by showing what you're doing on various websites.
+---
 
-<div align="center">
-    <a target="_blank" href="https://discord.premid.app/" title="Join our Discord!">
-        <img src="https://img.shields.io/discord/493130730549805057?label=Discord&labelColor=7289da&color=ddd&logo=premid&logoColor=fff&logoSize=auto&style=for-the-badge" alt="Join our Discord!">
-    </a>
-</div>
+## 📌 Overview
 
+This repository contains **custom and extended PreMiD Activities** used to display Discord Rich Presence for various websites.
+
+Alongside Activities inspired by the official PreMiD Store, this project also includes **additional websites that are not available in the PreMiD Store**, created for personal use, testing, and extended website support.
+
+These Activities enhance your Discord status by showing:
+- The website you are currently using
+- The page or content you are viewing
+- Time spent on the website (when supported)
+
+---
+
+## ✨ Features
+
+- ✅ Custom PreMiD Activities
+- ✅ Support for websites **not available in the PreMiD Store**
+- ✅ Modified and experimental presence logic
+- ✅ Live development with automatic reload
+- ✅ Fully compatible with the PreMiD browser extension
+
+---
+
+## ⚠️ Important Notes
+
+- This repository is **not an official PreMiD repository**
+- Some Activities may be experimental or intended for personal use
+- Activities in this repository are **not guaranteed** to be accepted into the official PreMiD Store
+
+---
+
+## 🧰 Requirements
+
+Make sure you have the following installed:
+
+- **Node.js v20 or higher**
+- **npm**
+- **PreMiD Browser Extension**  
+  https://premid.app/downloads
 ---
 
 ## Getting Started
