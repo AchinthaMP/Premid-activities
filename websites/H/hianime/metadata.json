@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.premid.app/metadata/1.16",
+  "apiVersion": 1,
+  "author": {
+    "id": "958696784421601290",
+    "name": "slayer.zip"
+  },
+  "service": "hianime",
+  "description": {
+    "en": "HiAnime is a Free anime streaming website which you can watch English Subbed and Dubbed Anime online with No Account and Daily update."
+  },
+  "url": "hianime.to",
+  "regExp": "^https?[:][/][/](www[.])?hianime[.]to[\\/]",
+  "version": "1.0.0",
+  "logo": "https://play-lh.googleusercontent.com/yUlrO3h_6D48A6b5Xo1Ory44TeUVPDOKv5Af_wEvcJAandq4l6O1FkHtXyP1Z6KzQsOuabspBUterDl0iKFbrA",
+  "thumbnail": "https://play-lh.googleusercontent.com/yUlrO3h_6D48A6b5Xo1Ory44TeUVPDOKv5Af_wEvcJAandq4l6O1FkHtXyP1Z6KzQsOuabspBUterDl0iKFbrA",
+  "color": "#FFBADE",
+  "category": "anime",
+  "tags": [
+    "anime",
+    "streaming",
+    "video"
+  ]
+}
